@@ -1,0 +1,5 @@
+com/elias/sync/Config.class
+com/elias/sync/Main.class
+com/elias/sync/PrestaShopClient.class
+com/elias/sync/Sincronizador.class
+com/elias/sync/OdooClient.class
